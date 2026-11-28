@@ -1,9 +1,10 @@
+```psc
 Algoritmo MayoryMenorenVector
 	Definir mayor, menor, posicionMayor, posicionMenor, i, vector Como Entero
 	Dimensionar numeros[10]
 	
 	Para i <- 1 Hasta 10 Hacer
-		Escribir "Ingrese un número, por favor: ", i
+		Escribir "Ingrese un nÃºmero, por favor: ", i
 		Leer numeros(i)
 	FinPara
 	
@@ -22,6 +23,7 @@ Algoritmo MayoryMenorenVector
 			posicionMenor <- i
 		FinSi
 	FinPara
-	Escribir "El número mayor es ", mayor, " y está en la posición ", ":" posicionMayor
-	Escribir "El número menor es ", menor, " y está en la posición ", ":" posicionMenor
+	Escribir "El nÃºmero mayor es ", mayor, " y estÃ¡ en la posiciÃ³n ", ":" posicionMayor
+	Escribir "El nÃºmero menor es ", menor, " y estÃ¡ en la posiciÃ³n ", ":" posicionMenor
 FinAlgoritmo
+```
