@@ -1,3 +1,4 @@
+```psc
 Algoritmo LlenaryMostrarunVector
 	Definir Num, i Como Entero
 	Definir Mostrar_vector Como Entero
@@ -14,3 +15,4 @@ Algoritmo LlenaryMostrarunVector
 		Escribir numeros(i)
 	FinPara
 FinAlgoritmo
+```
