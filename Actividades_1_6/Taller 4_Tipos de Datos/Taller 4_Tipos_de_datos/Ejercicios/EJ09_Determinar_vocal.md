@@ -1,3 +1,4 @@
+```psc
 Algoritmo Determinar_vocal
 	Definir vocal Como Caracter 
 	
@@ -10,3 +11,4 @@ Algoritmo Determinar_vocal
 		Escribir "La letra que escribio No es vocal."
 	FinSi
 FinAlgoritmo
+```
