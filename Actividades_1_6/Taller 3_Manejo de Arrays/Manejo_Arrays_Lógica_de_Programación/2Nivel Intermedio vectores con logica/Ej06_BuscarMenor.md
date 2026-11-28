@@ -1,10 +1,11 @@
+```psc
 Algoritmo BuscarMenor
 	Definir i, Num, Menorr, posicion Como Entero
 	Dimensionar Num[8]
 	
-	Escribir "Por favor, ingrese 8 números: "
+	Escribir "Por favor, ingrese 8 nÃºmeros: "
 	Para i <- 1 Hasta 8 Con Paso 1 Hacer
-		Escribir "Por favor, digite el número ", i, ":"
+		Escribir "Por favor, digite el nÃºmero ", i, ":"
 		Leer Num[i]
 	FinPara
 	Menorr <- Num[1]
@@ -15,6 +16,7 @@ Algoritmo BuscarMenor
 			posicion <- i
 		FinSi
 	FinPara
-	Escribir "El número menor es: ", Menorr
-	Escribir "La posición del número es: ", posicion
+	Escribir "El nÃºmero menor es: ", Menorr
+	Escribir "La posiciÃ³n del nÃºmero es: ", posicion
 FinAlgoritmo
+```
