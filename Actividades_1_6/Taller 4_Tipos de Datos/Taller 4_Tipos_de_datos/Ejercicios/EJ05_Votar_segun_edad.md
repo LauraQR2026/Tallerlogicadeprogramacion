@@ -1,3 +1,4 @@
+```psc
 Algoritmo Votar_segun_edad
 	Definir edad Como Entero
 	
@@ -10,3 +11,4 @@ Algoritmo Votar_segun_edad
 		Escribir "Lo sentimos, usted no puede votar."
 	FinSi
 FinAlgoritmo
+```
