@@ -1,3 +1,4 @@
+```psc
 Algoritmo SumadeunVector
 	Definir notas, suma, promedio, i Como Real
 	Dimensionar notas(6)
@@ -12,3 +13,4 @@ Algoritmo SumadeunVector
 	Escribir "La suma de las notas es: ", suma
 	Escribir "El promedio es: ", promedio
 FinAlgoritmo
+```
