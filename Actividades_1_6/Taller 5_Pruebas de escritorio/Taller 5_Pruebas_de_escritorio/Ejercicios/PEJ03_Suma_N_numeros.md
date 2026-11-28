@@ -1,7 +1,8 @@
+```psc
 Algoritmo Suma_N_numeros
 	Definir n, i, suma Como Entero
 	
-	Escribir "Digite un número entero positivo:"
+	Escribir "Digite un nÃºmero entero positivo:"
 	Leer n
 	Suma = 0
 	Para i <- 1 Hasta n Hacer
@@ -9,3 +10,4 @@ Algoritmo Suma_N_numeros
 	FinPara
 	Escribir "La suma de 1 a ", n, " es: ", suma
 FinAlgoritmo
+```
