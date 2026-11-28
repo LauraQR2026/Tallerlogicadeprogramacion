@@ -1,3 +1,4 @@
+```psc
 Algoritmo concatenar_nombre_apellido
 	Definir nombre, apellido, NombreCompleto Como cadena
 	
@@ -8,3 +9,4 @@ Algoritmo concatenar_nombre_apellido
 	NombreCompleto <- nombre + " " + apellido
 	Escribir "Su nombre completo es: ", NombreCompleto
 FinAlgoritmo
+```
