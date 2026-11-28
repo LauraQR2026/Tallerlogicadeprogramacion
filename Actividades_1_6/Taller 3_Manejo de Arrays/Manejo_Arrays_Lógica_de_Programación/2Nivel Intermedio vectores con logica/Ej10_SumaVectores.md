@@ -1,3 +1,4 @@
+```psc
 Algoritmo SumaVectores
 	Definir Vec1, Vec2, Vec3, i Como Entero
 	Dimensionar Vec1[5]
@@ -6,12 +7,12 @@ Algoritmo SumaVectores
 	
 	Escribir "Primer vector."
 	Para i <- 1 Hasta 5 Hacer
-		Escribir "Por favor ingrese un número ", i, ":"
+		Escribir "Por favor ingrese un nÃºmero ", i, ":"
 		Leer Vec1[i]
 	FinPara
 	Escribir "Segundo vector."
 	Para i <- 1 Hasta 5 Hacer
-		Escribir "Por favor ingrese un número ", i, ":"
+		Escribir "Por favor ingrese un nÃºmero ", i, ":"
 		Leer Vec2[i]
 	FinPara
 	Para i <- 1 Hasta 5 Hacer
@@ -21,4 +22,5 @@ Algoritmo SumaVectores
 	Para i <- 1 Hasta 5 Hacer
 		Escribir Sin Saltar Vec3[i], " "
 	FinPara
-FinAlgoritmo 
+FinAlgoritmo
+```
