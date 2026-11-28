@@ -1,8 +1,9 @@
+```psc
 Algoritmo Mayor_dos_numeros
 	Definir a, b Como Entero
-	Escribir "Digite el primer número:"
+	Escribir "Digite el primer nÃºmero:"
 	Leer a
-	Escribir "Digite el segundo número:"
+	Escribir "Digite el segundo nÃºmero:"
 	Leer b
 	si a > b Entonces
 		Escribir "El mayor es: ", a
@@ -10,3 +11,4 @@ Algoritmo Mayor_dos_numeros
 		Escribir "El mayor es: ", b
 	FinSi
 FinAlgoritmo
+```
