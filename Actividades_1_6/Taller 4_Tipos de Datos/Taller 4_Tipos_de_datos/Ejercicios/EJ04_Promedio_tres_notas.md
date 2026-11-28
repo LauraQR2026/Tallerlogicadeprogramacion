@@ -1,3 +1,4 @@
+```psc
 Algoritmo Promedio_tres_notas
 	Definir Nota1, Nota2, Nota3, promedio Como Real
 	
@@ -16,3 +17,4 @@ Algoritmo Promedio_tres_notas
 		Escribir "Reprobado."
 	FinSi
 FinAlgoritmo
+```
