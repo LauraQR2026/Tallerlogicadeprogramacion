@@ -1,3 +1,4 @@
+```psc
 Algoritmo Login
 	Definir password Como Caracter
 	Definir intentos Como Entero
@@ -5,13 +6,13 @@ Algoritmo Login
 	intentos <- 0
 	acceso <- Falso
 	Mientras intentos < 3 Y NO acceso Hacer
-		Escribir "Digite la contraseña:"
+		Escribir "Digite la contraseÃ±a:"
 		Leer password
 		Si password = "12345" Entonces
             acceso = Verdadero
 		Sino
             intentos <- intentos + 1
-			Escribir "Contraseña incorrecta. Intento ", intentos, " de 3"
+			Escribir "ContraseÃ±a incorrecta. Intento ", intentos, " de 3"
 		FinSi
 	FinMientras
 	Si acceso Entonces
@@ -20,3 +21,4 @@ Algoritmo Login
 		Escribir "Cuenta bloqueada"
 		FinSi
 FinAlgoritmo
+```
