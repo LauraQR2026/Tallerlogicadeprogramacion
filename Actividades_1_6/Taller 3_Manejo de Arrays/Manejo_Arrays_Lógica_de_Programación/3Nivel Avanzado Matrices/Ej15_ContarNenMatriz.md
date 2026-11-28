@@ -1,3 +1,4 @@
+```psc
 Algoritmo ContarNenMatriz
 	Definir i, j, c, contador, Num, matriz Como Entero
 	Definir Esprimo Como Logico
@@ -5,10 +6,10 @@ Algoritmo ContarNenMatriz
 	
 	contador <- 0
 	
-	Escribir "Por favor, escriba 16 números:"
+	Escribir "Por favor, escriba 16 nÃºmeros:"
 	Para i <- 1 Hasta 4 Hacer
 		Para j <- 1 Hasta 4 Hacer
-			Escribir "Posición [", i, ",", j, "]:"
+			Escribir "PosiciÃ³n [", i, ",", j, "]:"
 			Leer matriz[i,j]
 		FinPara
 	FinPara
@@ -47,3 +48,4 @@ Algoritmo ContarNenMatriz
 	Escribir ""
 	Escribir "El total de numeros primos: ", contador
 FinAlgoritmo
+```
