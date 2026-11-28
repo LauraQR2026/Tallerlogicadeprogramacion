@@ -1,9 +1,10 @@
+```psc
 Algoritmo Contar_pares_impares
 	Definir i, pares, impares, v Como Entero
 	Dimensionar v[5]
 	
 	Para i <- 1 Hasta 5 Hacer
-		Escribir "Digite el número ", i, ":"
+		Escribir "Digite el nÃºmero ", i, ":"
 		Leer v[i]
 	FinPara
 	pares = 0
@@ -18,3 +19,4 @@ Algoritmo Contar_pares_impares
 	Escribir "Cantidad de pares: ", pares
 	Escribir "Cantidad de impares: ", impares
 FinAlgoritmo
+```
