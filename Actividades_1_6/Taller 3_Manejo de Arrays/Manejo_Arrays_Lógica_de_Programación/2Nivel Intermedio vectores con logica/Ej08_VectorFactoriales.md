@@ -1,10 +1,11 @@
+```psc
 Algoritmo VectorFactoriales
 	Definir Fact, Num, i, Aux, j Como Entero
 	Dimensionar Num[5]
 	Dimensionar Fact[5]
 	
 	Para i <- 1 Hasta 5 Hacer
-		Escribir "Por favor, ingrese un número: ", i
+		Escribir "Por favor, ingrese un nÃºmero: ", i
 		Leer Num[i]
 	FinPara
 	Para i <- 1 Hasta 5 Hacer
@@ -18,3 +19,4 @@ Algoritmo VectorFactoriales
 		Escribir "El factorial de ", Num[i] " es ", Fact[i]
 	FinPara
 FinAlgoritmo
+```
