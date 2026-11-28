@@ -1,3 +1,4 @@
+```psc
 Algoritmo PromedioVector
 	Definir i, Notas, Suma, Promedio Como Entero
 	Dimensionar Notas[5]
@@ -13,3 +14,4 @@ Algoritmo PromedioVector
 	Escribir "La suma de las notas es: ", Suma
 	Escribir "El promedio de las notas es: ", Promedio
 FinAlgoritmo
+```
