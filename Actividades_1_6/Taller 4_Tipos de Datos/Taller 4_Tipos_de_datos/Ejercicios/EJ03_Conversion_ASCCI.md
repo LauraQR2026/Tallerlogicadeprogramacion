@@ -1,3 +1,4 @@
+```psc
 Algoritmo Conversion_ASCII
 	Definir letra,respuesta Como Caracter
 	Definir codigo,respuestaCodigo Como Entero
@@ -35,11 +36,11 @@ Algoritmo Conversion_ASCII
 		"y": codigo <- 121
 		"z": codigo <- 122
 	FinSegun
-	Escribir  "El número ASCII de la letra minuscula es seleccionada es: ",codigo;
+	Escribir  "El nÃºmero ASCII de la letra minuscula es seleccionada es: ",codigo;
 	
 	respuestaCodigo<-codigo-valorASCII;
 	
-	Escribir  "El número ASCII de la letra mayuscula  es seleccionada es: ",respuestaCodigo;
+	Escribir  "El nÃºmero ASCII de la letra mayuscula  es seleccionada es: ",respuestaCodigo;
 	
 	segun respuestaCodigo Hacer
 		65: respuesta <- "A"
@@ -71,3 +72,4 @@ Algoritmo Conversion_ASCII
 	FinSegun
 	Escribir  "La letra en mayuscula es : ",respuesta;
 FinAlgoritmo
+```
