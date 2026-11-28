@@ -1,13 +1,14 @@
+```psc
 Algoritmo TransponerMatriz
 	Definir i, j, Matriz, transpuesta Como Entero
 	Dimensionar Matriz[3,3]
 	Dimensionar transpuesta[3,3]
 	
 	//M original
-	Escribir "Por favor, escriba 9 números: "
+	Escribir "Por favor, escriba 9 nÃºmeros: "
 	Para i <- 1 Hasta 3 Hacer
 		Para j <- 1 Hasta 3 Hacer
-			Escribir "Posición [", i, ",", j, "]: "
+			Escribir "PosiciÃ³n [", i, ",", j, "]: "
 			Leer Matriz[i,j]
 		FinPara
 	FinPara
@@ -36,3 +37,4 @@ Algoritmo TransponerMatriz
 		Escribir ""
 	FinPara
 FinAlgoritmo
+```
