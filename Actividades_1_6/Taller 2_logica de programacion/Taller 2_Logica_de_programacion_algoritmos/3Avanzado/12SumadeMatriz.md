@@ -1,3 +1,4 @@
+```psc
 Algoritmo SumadeMatriz
 	Definir matriz, i, j, Totalsuma, SumaDiagonal como entero
 	Dimensionar matriz[3,3]
@@ -7,7 +8,7 @@ Algoritmo SumadeMatriz
 	
 	Para i <- 1 Hasta 3 Hacer
 		Para j <- 1 Hasta 3 Hacer
-			Escribir "Escriba el número de la fila ", i, " columna ", j, ":"
+			Escribir "Escriba el nÃºmero de la fila ", i, " columna ", j, ":"
 			Leer matriz[i,j]
 		FinPara
 	FinPara
@@ -21,6 +22,7 @@ Algoritmo SumadeMatriz
 			FinSi
 		FinPara
 	FinPara
-	Escribir "La suma de todos los números es: ", Totalsuma
+	Escribir "La suma de todos los nÃºmeros es: ", Totalsuma
 	Escribir "La suma de la diagonal principal es: ", SumaDiagonal
 FinAlgoritmo
+```
