@@ -1,3 +1,4 @@
+```psc
 Algoritmo SumaFilas_Columnas
 	Definir i, j, suma, Mat Como Entero
 	Definir Col1, Col2, Col3, Col4 Como Entero
@@ -15,7 +16,7 @@ Algoritmo SumaFilas_Columnas
 	
 	Para i <- 1 Hasta 4 Hacer
 		Para j <- 1 Hasta 4 Hacer
-			Escribir "Por favor, ingrese un número para la fila ", i, " Columna ", j
+			Escribir "Por favor, ingrese un nÃºmero para la fila ", i, " Columna ", j
 			Leer Mat[i,j]
 			//Filas
 			Si i = 1 Entonces
@@ -54,3 +55,4 @@ Algoritmo SumaFilas_Columnas
 	Escribir "Suma de la Columna 3: ", Col3
 	Escribir "Suma de la Columna 4: ", Col4
 FinAlgoritmo
+```
