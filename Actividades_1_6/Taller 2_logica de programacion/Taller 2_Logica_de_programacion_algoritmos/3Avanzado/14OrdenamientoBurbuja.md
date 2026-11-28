@@ -1,10 +1,11 @@
+```psc
 Algoritmo OrdenamientoBurbuja
 	Definir i, j, aux, vector Como Entero
 	Dimensionar vector[8]
 	
-	Escribir "Por favor, escriba 8 números: "
+	Escribir "Por favor, escriba 8 nÃºmeros: "
 	Para i <- 1 Hasta 8 Hacer
-		Escribir "Número ", i, ":"
+		Escribir "NÃºmero ", i, ":"
 		Leer vector[i]
 	FinPara
 	
@@ -23,3 +24,4 @@ Algoritmo OrdenamientoBurbuja
 	FinPara
 	Escribir ""
 FinAlgoritmo
+```
