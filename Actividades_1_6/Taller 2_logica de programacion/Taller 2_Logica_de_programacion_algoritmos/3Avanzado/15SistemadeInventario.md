@@ -1,7 +1,8 @@
+```psc
 Algoritmo SistemadeInventario
 	Definir productos, Buscarnombre Como Cadena
 	Definir i, cantidad, opciones Como Entero
-	Definir Encontrado Como Lógico
+	Definir Encontrado Como LÃ³gico
 	Dimensionar productos(10)
 	
 	cantidad <- 0
@@ -13,7 +14,7 @@ Algoritmo SistemadeInventario
 		Escribir "2. Mostrar los productos."
 		Escribir "3. Buscar el producto."
 		Escribir "4. Salir."
-		Escribir "Por favor, seleccione una opción:"
+		Escribir "Por favor, seleccione una opciÃ³n:"
 		Leer opciones
 		
 		//Agregar
@@ -23,9 +24,9 @@ Algoritmo SistemadeInventario
 				Leer Buscarnombre
 				productos[cantidad+1] <- Buscarnombre
 				cantidad <- cantidad + 1
-				Escribir "El producto fue agregado con éxito."
+				Escribir "El producto fue agregado con Ã©xito."
 			SiNo
-				Escribir "El inventario está lleno, no se puede agregar más."
+				Escribir "El inventario estÃ¡ lleno, no se puede agregar mÃ¡s."
 			FinSi
 		FinSi
 		//Anotar
@@ -41,7 +42,7 @@ Algoritmo SistemadeInventario
 		FinSi
 		//Buscar
 		Si opciones = 3 Entonces
-			Escribir "¿Qué producto quiere buscar?"
+			Escribir "Â¿QuÃ© producto quiere buscar?"
 			Leer Buscarnombre
 			Si cantidad = 0 Entonces
 				Escribir "No hay productos para buscar."
@@ -59,7 +60,7 @@ Algoritmo SistemadeInventario
 		FinSi
 		//Salir
 		Si opciones = 4 Entonces
-			Escribir "Saliendo del sistema...¡Gracias!"
+			Escribir "Saliendo del sistema...Â¡Gracias!"
 		FinSi
 		Si opciones <1 O opciones >4 Entonces
 			Escribir "Opcion no valida."
@@ -69,3 +70,4 @@ Algoritmo SistemadeInventario
 		Esperar Tecla
 	FinMientras
 FinAlgoritmo
+```
