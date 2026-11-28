@@ -1,3 +1,4 @@
+```psc
 Algoritmo BuscarValor
 	Definir i, j, Buscar, Num Como Entero
 	Definir Encontrado Como Logico
@@ -5,11 +6,11 @@ Algoritmo BuscarValor
 	
 	Para i <- 1 Hasta 3 Hacer
 		Para j <- 1 Hasta 3 Hacer
-			Escribir "Por favor, ingrese un número para la fila ", i, " Columna ", j
+			Escribir "Por favor, ingrese un nÃºmero para la fila ", i, " Columna ", j
 			Leer Num[i,j]
 		FinPara
 	FinPara
-	Escribir "¿Qué número desea buscar?"
+	Escribir "Â¿QuÃ© nÃºmero desea buscar?"
 	Leer Buscar
 	Encontrado <- Falso
 	
@@ -17,11 +18,12 @@ Algoritmo BuscarValor
 		Para j <- 1 Hasta 3 Hacer
 			Si Num[i,j] = Buscar Entonces
 				Encontrado <- Verdadero
-				Escribir "El número fue encontrado en la Fila ", i, " Columna ", j
+				Escribir "El nÃºmero fue encontrado en la Fila ", i, " Columna ", j
 			FinSi
 		FinPara
 	FinPara
 	Si Encontrado = Falso Entonces
-		Escribir "Lo sentimos ese número no se encuentra"
+		Escribir "Lo sentimos ese nÃºmero no se encuentra"
 	FinSi
 FinAlgoritmo
+```
