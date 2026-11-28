@@ -1,3 +1,4 @@
+```psc
 Algoritmo aritmetica_entera_real
 	Definir a Como Entero
 	Definir b Como Real
@@ -5,6 +6,7 @@ Algoritmo aritmetica_entera_real
 	a <- trunc(10 / 3)
 	b <- 10.0 / 3.0
 	
-	Escribir "Resultado del número entero: ", a
-	Escribir "Resultado del número real: ", b
+	Escribir "Resultado del nÃºmero entero: ", a
+	Escribir "Resultado del nÃºmero real: ", b
 FinAlgoritmo
+```
