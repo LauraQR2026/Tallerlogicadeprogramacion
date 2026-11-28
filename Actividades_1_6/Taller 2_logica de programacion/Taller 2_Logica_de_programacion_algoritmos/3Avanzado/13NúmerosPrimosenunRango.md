@@ -1,3 +1,4 @@
+```psc
 Funcion resultado <- Esprimo(n) 
 		Definir resultado Como Logico 
 		Definir i, contador Como Entero
@@ -27,10 +28,11 @@ Algoritmo RangoenPrimos
 	Escribir "Escriba el fin del rango: "
 	Leer final
 	
-	Escribir "Los números primos entre ", inicio, " y ", final, " son: "
+	Escribir "Los nÃºmeros primos entre ", inicio, " y ", final, " son: "
 	para i <- inicio Hasta final Hacer
 		si Esprimo(i) = Verdadero Entonces
 			Escribir i
 		FinSi
 	FinPara	
 FinAlgoritmo
+```
