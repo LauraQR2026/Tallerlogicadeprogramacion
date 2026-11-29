@@ -19,7 +19,7 @@ Muchas gracias.
 ---
 | TALLER | NOMBRE | LINK |
 | :---: | --- | :---: |
-| 1 | Fundamentos de programación | [Actividades_1_6/Taller 1_Fundamentos_programación/Taller 1_Fundamentos programacion](Taller_1_Fundamentos_programación) |
+| 1 | Fundamentos de programación |[Ver](Actividades_1_6/Taller 1_Fundamentos_programación/Taller 1_Fundamentos programacion)|
 | 2 | Lógica de programación | [Ver](Taller_2_logica_de_programacion) |
 | 3 | Manejo de Arrays | [Ver](Taller_3_Manejo_de_Arrays) |
 | 4 | Tipos de Datos | [Ver](Taller_4_Tipos_de_Datos) |
