@@ -1,7 +1,8 @@
+```psc
 Algoritmo Operador_NO
 		Definir esta_lloviendo Como Logico
 		
-		Escribir "¿Esta lloviendo? (Verdadero/Falso):"
+		Escribir "Â¿Esta lloviendo? (Verdadero/Falso):"
 		Leer esta_lloviendo
 		
 		Si NO (esta_lloviendo) Entonces
@@ -10,3 +11,4 @@ Algoritmo Operador_NO
 			Escribir "Debe lleva paraguas."
 		FinSi
 FinAlgoritmo
+```
