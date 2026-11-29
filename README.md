@@ -17,6 +17,12 @@ Además, se vincula las imágenes de los diagramas de flujo con su respectivo no
 Muchas gracias.
 
 ---
+| TALLER | NOMBRE TALLER | LINK |
+| :---: | :---: | :---: |
+| 1 | V | V |
+| 2 | F | F |
+| 3 | V | F |
+| 4 | F | F |
 
 ## 📑 Tabla de Contenido
 ## ✅**Ejercicios Basicos:**
