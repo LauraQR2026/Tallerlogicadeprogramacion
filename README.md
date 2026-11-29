@@ -1,4 +1,4 @@
-# Taller-logica-de-programacion
+# Talleres-logica-de-programacion
 
 - **Nombre:** Laura Vanessa Quintero Rojas.
 - **Ficha:** 3601847
@@ -11,11 +11,8 @@
 
 # Cordial saludo, 
 
-Por medio de este repositorio hago entrega de las actividades del Taller 2 de Lógica de programación, cuyas actividades se clasifican en tres niveles, los cuales son: 
-- **Nivel Basico.**
-- **Nivel Medio.**
-- **Nivel Alto.**
-  
+Por medio de este repositorio hago entrega de las actividades del Taller 1 Fundamentos de programación hasta el Taller 6 Tablas de verdad y operadores lógicos. Las actividades se clasifican en sus respectivas carpetas con los talleres solicitados.
+
 Además, se vincula las imágenes de los diagramas de flujo con su respectivo nombre para identificar con cuál Pseudocodigo fue hecho. 
 Muchas gracias.
 
