@@ -1,4 +1,4 @@
-# Talleres-logica-de-programacion
+# 📁TALLERES DE LOGICA DE PROGRAMACIÓN.📁
 
 - **Nombre:** Laura Vanessa Quintero Rojas.
 - **Ficha:** 3601847
