@@ -1,3 +1,4 @@
+```psc
 Algoritmo Operador_O
 		Definir dia Como Caracter
 		
@@ -10,3 +11,4 @@ Algoritmo Operador_O
 			Escribir "No es fin de semana"
 		FinSi
 FinAlgoritmo
+```
