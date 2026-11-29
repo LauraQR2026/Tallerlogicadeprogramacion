@@ -24,7 +24,7 @@ Muchas gracias.
 
 ## 📚 Índice de talleres
 
-[Taller 1_Fundamentos programacion]([Actividades_1_6/Taller 1_Fundamentos_programación](https://github.com/LauraQR2026/Tallerlogicadeprogramacion/tree/8752c5004f543f92cb0832dbd29fe8c1225854ba/Actividades_1_6/Taller%201_Fundamentos_programaci%C3%B3n))
+[Taller 1_Fundamentos programacion](https://github.com/LauraQR2026/Tallerlogicadeprogramacion/tree/8752c5004f543f92cb0832dbd29fe8c1225854ba/Actividades_1_6/Taller%201_Fundamentos_programaci%C3%B3n))
 
 [Taller 2_logica de programacion](https://github.com/LauraQR2026/Tallerlogicadeprogramacion/tree/8752c5004f543f92cb0832dbd29fe8c1225854ba/Actividades_1_6/Taller%202_logica%20de%20programacion)
 
