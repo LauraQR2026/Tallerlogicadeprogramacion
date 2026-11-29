@@ -1,3 +1,4 @@
+```psc
 Algoritmo ValidacionTriangulo
 		Definir a, b, c Como Real
 		
@@ -14,3 +15,4 @@ Algoritmo ValidacionTriangulo
 			Escribir "No forma un triangulo."
 		FinSi
 FinAlgoritmo
+```
