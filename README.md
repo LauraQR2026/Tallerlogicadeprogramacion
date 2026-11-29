@@ -16,8 +16,6 @@ Por medio de este repositorio hago entrega de las actividades del Taller 1 Funda
 Además, se vincula las imágenes de los diagramas de flujo con su respectivo nombre para identificar con cuál Pseudocodigo fue hecho. 
 Muchas gracias.
 
----
-
 # 🧠 Algoritmia
 
 > Repositorio con los talleres del curso de algoritmia. Cada taller está en su propia carpeta con enunciado, ejercicios y solución o entregables.
@@ -27,3 +25,4 @@ Muchas gracias.
 ## 📚 Índice de talleres
 
 [Taller 1_Fundamentos programacion]([Actividades_1_6/Taller 1_Fundamentos_programación](https://github.com/LauraQR2026/Tallerlogicadeprogramacion/tree/8752c5004f543f92cb0832dbd29fe8c1225854ba/Actividades_1_6/Taller%201_Fundamentos_programaci%C3%B3n))
+[Taller 2_logica de programacion](https://github.com/LauraQR2026/Tallerlogicadeprogramacion/tree/8752c5004f543f92cb0832dbd29fe8c1225854ba/Actividades_1_6/Taller%202_logica%20de%20programacion)
