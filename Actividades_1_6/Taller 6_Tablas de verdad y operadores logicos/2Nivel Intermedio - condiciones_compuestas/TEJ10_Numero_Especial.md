@@ -1,3 +1,4 @@
+```psc
 Algoritmo Numero_Especial
 		Definir Num Como Entero
 		
@@ -5,8 +6,9 @@ Algoritmo Numero_Especial
 		Leer Num
 		
 		Si (Num > 0 Y Num MOD 2 = 0) O (Num < 0 Y Num MOD 2 <> 0) Entonces
-			Escribir "Es un número especial."
+			Escribir "Es un nÃºmero especial."
 		SiNo
-			Escribir "No es un número especial."
+			Escribir "No es un nÃºmero especial."
 		FinSi
 FinAlgoritmo
+```
