@@ -17,14 +17,7 @@ Además, se vincula las imágenes de los diagramas de flujo con su respectivo no
 Muchas gracias.
 
 ---
-| TALLER | NOMBRE | LINK |
-| :---: | --- | :---: |
-| 1 | Fundamentos de programación |[Ver](Actividades_1_6/Taller 1_Fundamentos_programación/Taller 1_Fundamentos programacion)|
-| 2 | Lógica de programación | [Ver](Taller_2_logica_de_programacion) |
-| 3 | Manejo de Arrays | [Ver](Taller_3_Manejo_de_Arrays) |
-| 4 | Tipos de Datos | [Ver](Taller_4_Tipos_de_Datos) |
-| 5 | Pruebas de escritorio | [Ver](Taller_5_Pruebas_de_escritorio) |
-| 6 | Tablas de verdad y operadores | [Ver](Taller_6_Tablas_de_verdad_y_operadores) |
+Actividades_1_6/Taller 1_Fundamentos_programación/Taller 1_Fundamentos programacion/Taller 1 - Laura Quintero.pdf
 
 ## 📑 Tabla de Contenido
 ## ✅**Ejercicios Basicos:**
