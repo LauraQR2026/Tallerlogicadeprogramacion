@@ -1,3 +1,4 @@
+```psc
 Algoritmo Elegibilidad_Beca
 		Definir promedio Como Real
 		Definir materias_reprobadas Como Entero
@@ -25,3 +26,4 @@ Algoritmo Elegibilidad_Beca
 			Escribir "No es elegible para la beca."
 		FinSi
 FinAlgoritmo
+```
