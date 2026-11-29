@@ -19,7 +19,7 @@ Muchas gracias.
 ---
 | TALLER | NOMBRE TALLER | LINK |
 | :---: | :---: | :---: |
-| 1 | Fundamentos de programación. | [Taller 1] |
+| 1 | Fundamentos de programación. | (https://github.com/LauraQR2026/Tallerlogicadeprogramacion/tree/d8eac2e1928095e6e59d4669c130fdd746c1540a/Actividades_1_6/Taller%201_Fundamentos_programaci%C3%B3n/Taller%201_Fundamentos%20programacion) |
 | 2 | F | F |
 | 3 | V | F |
 | 4 | F | F |
