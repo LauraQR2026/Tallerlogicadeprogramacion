@@ -1,10 +1,11 @@
+```psc
 Algoritmo AccesoASistema
 		Definir password_correcta Como Logico
 		Definir cuenta_bloqueada Como Logico
 		
-		Escribir "¿La contraseña es correcta? (Verdadero/Falso):"
+		Escribir "Â¿La contraseÃ±a es correcta? (Verdadero/Falso):"
 		Leer password_correcta
-		Escribir "¿La cuenta esta bloqueada? (Verdadero/Falso):"
+		Escribir "Â¿La cuenta esta bloqueada? (Verdadero/Falso):"
 		Leer cuenta_bloqueada
 		
 		Si (password_correcta) Y NO (cuenta_bloqueada) Entonces
@@ -13,3 +14,4 @@ Algoritmo AccesoASistema
 			Escribir "Acceso denegado."
 		FinSi
 FinAlgoritmo
+```
