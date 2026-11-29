@@ -19,10 +19,12 @@ Muchas gracias.
 ---
 | TALLER | NOMBRE TALLER | LINK |
 | :---: | :---: | :---: |
-| 1 | V | V |
+| 1 | Fundamentos de programación. | [Taller 1] |
 | 2 | F | F |
 | 3 | V | F |
 | 4 | F | F |
+| 5 | F | F |
+| 6 | F | F |
 
 ## 📑 Tabla de Contenido
 ## ✅**Ejercicios Basicos:**
