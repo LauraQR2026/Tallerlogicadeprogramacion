@@ -1,3 +1,4 @@
+```psc
 Algoritmo Alerta_Temperatura
 		Definir temperatura Como Real
 		Definir humedad Como Real
@@ -10,7 +11,7 @@ Algoritmo Alerta_Temperatura
 		Leer temperatura
 		Escribir "Por favor, ingrese la humedad:"
 		Leer humedad
-		Escribir "¿Hay viento fuerte? (Verdadero/Falso):"
+		Escribir "Â¿Hay viento fuerte? (Verdadero/Falso):"
 		Leer viento_fuerte
 		
 		temp_mayor_40 = temperatura > 40
@@ -23,3 +24,4 @@ Algoritmo Alerta_Temperatura
 			Escribir "Sin alarma"
 		FinSi
 FinAlgoritmo
+```
