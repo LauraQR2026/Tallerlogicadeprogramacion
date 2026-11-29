@@ -17,22 +17,13 @@ Además, se vincula las imágenes de los diagramas de flujo con su respectivo no
 Muchas gracias.
 
 ---
-Actividades_1_6/Taller 1_Fundamentos_programación/Taller 1_Fundamentos programacion/Taller 1 - Laura Quintero.pdf
 
-## 📑 Tabla de Contenido
-## ✅**Ejercicios Basicos:**
-1. [Ejercicio básico de Calculo de Promedio](1Basico/Ej01_CalculoPromedio.md)
-2. [Ejercicio básico de Area de rectangulo](1Basico/Ej02_AreaRectangulo.md)
-3. [Ejercicio básico Signo numérico](1Basico/Ej03_SignoNumerico.md)
-4. [Ejercicio básico Calculadora Básica](1Basico/Ej04_CalculadoraBasica.md)
-5. [Ejercicio básico Conversión Temperatura](1Basico/Ej05_ConversionTemperatura.md)
+# 🧠 Algoritmia
 
-## ✅**Ejercicios Intermedios:**
-6. [Ejercicio Intermedio Suma de Números Pares](2Intermedio/Ej06_SumaNumerosPares.md)
-7. [Ejercicio Intermedio Factorial de N](2Intermedio/Ej07_FactorialdeN.md)
-8. [Ejercicio Intermedio Conteo de Vocales](2Intermedio/Ej08_ConteodeVocales.md)
-9. [Ejercicio Intermedio Serie Fibonacci](2Intermedio/Ej09_SerieFibonacci.md)
-10. [Ejercicio Intermedio Sistema Login](2Intermedio/Ej10_SistemaLogin.md)
+> Repositorio con los talleres del curso de algoritmia. Cada taller está en su propia carpeta con enunciado, ejercicios y solución o entregables.
 
-## 🛠️**Diagramas:**
-1. [Diagramas](4Diagramas)
+---
+
+## 📚 Índice de talleres
+
+[Taller 1_Fundamentos programacion](Actividades_1_6/Taller 1_Fundamentos_programación)
