@@ -23,16 +23,17 @@ Muchas gracias.
 ---
 
 ## 📚 Índice de talleres
-| :---: |
-|🚀[Taller 1_Fundamentos programacion](https://github.com/LauraQR2026/Tallerlogicadeprogramacion/tree/8752c5004f543f92cb0832dbd29fe8c1225854ba/Actividades_1_6/Taller%201_Fundamentos_programaci%C3%B3n)|
-| :---: |
-|🚀[Taller 2_logica de programacion](https://github.com/LauraQR2026/Tallerlogicadeprogramacion/tree/8752c5004f543f92cb0832dbd29fe8c1225854ba/Actividades_1_6/Taller%202_logica%20de%20programacion)|
-| :---: |
-|🚀[Taller 3_Manejo de Arrays](https://github.com/LauraQR2026/Tallerlogicadeprogramacion/tree/8752c5004f543f92cb0832dbd29fe8c1225854ba/Actividades_1_6/Taller%203_Manejo%20de%20Arrays)|
-| :---: |
-|🚀[Taller 4_Tipos de Datos](https://github.com/LauraQR2026/Tallerlogicadeprogramacion/tree/8752c5004f543f92cb0832dbd29fe8c1225854ba/Actividades_1_6/Taller%204_Tipos%20de%20Datos)|
-| :---: |
-|🚀[Taller 5_Pruebas de escritorio](https://github.com/LauraQR2026/Tallerlogicadeprogramacion/tree/8752c5004f543f92cb0832dbd29fe8c1225854ba/Actividades_1_6/Taller%205_Pruebas%20de%20escritorio)|
-| :---: |
-|🚀[Taller 6_Tablas de verdad y operadores lógicos](https://github.com/LauraQR2026/Tallerlogicadeprogramacion/tree/8752c5004f543f92cb0832dbd29fe8c1225854ba/Actividades_1_6/Taller%206_Tablas%20de%20verdad%20y%20operadores%20logicos)|
-| :---: |
+
+| TALLER | NOMBRE |
+| 1 |🚀[Taller 1_Fundamentos programacion](https://github.com/LauraQR2026/Tallerlogicadeprogramacion/tree/8752c5004f543f92cb0832dbd29fe8c1225854ba/Actividades_1_6/Taller%201_Fundamentos_programaci%C3%B3n)|
+
+| 2 |🚀[Taller 2_logica de programacion](https://github.com/LauraQR2026/Tallerlogicadeprogramacion/tree/8752c5004f543f92cb0832dbd29fe8c1225854ba/Actividades_1_6/Taller%202_logica%20de%20programacion)|
+
+| 3 |🚀[Taller 3_Manejo de Arrays](https://github.com/LauraQR2026/Tallerlogicadeprogramacion/tree/8752c5004f543f92cb0832dbd29fe8c1225854ba/Actividades_1_6/Taller%203_Manejo%20de%20Arrays)|
+
+| 4 |🚀[Taller 4_Tipos de Datos](https://github.com/LauraQR2026/Tallerlogicadeprogramacion/tree/8752c5004f543f92cb0832dbd29fe8c1225854ba/Actividades_1_6/Taller%204_Tipos%20de%20Datos)|
+
+| 5 |🚀[Taller 5_Pruebas de escritorio](https://github.com/LauraQR2026/Tallerlogicadeprogramacion/tree/8752c5004f543f92cb0832dbd29fe8c1225854ba/Actividades_1_6/Taller%205_Pruebas%20de%20escritorio)|
+
+| 6 |🚀[Taller 6_Tablas de verdad y operadores lógicos](https://github.com/LauraQR2026/Tallerlogicadeprogramacion/tree/8752c5004f543f92cb0832dbd29fe8c1225854ba/Actividades_1_6/Taller%206_Tablas%20de%20verdad%20y%20operadores%20logicos)|
+
